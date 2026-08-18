@@ -1,0 +1,47 @@
+# Qt Creator and qmake user files
+*.pro.user
+*.pro.user.*
+*.qmake.stash
+*.qbs.user
+.qtc_clangd/
+
+# CMake and Qt build output
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+Makefile
+build/
+build-*/
+debug/
+release/
+bin/
+out/
+
+# IDE and operating-system files
+.vs/
+.vscode/
+.git_backup/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.vcxproj*
+Thumbs.db
+Desktop.ini
+
+# Generated and platform-specific binaries
+*.exe
+*.dll
+*.lib
+*.pdb
+*.obj
+*.o
+*.a
+*.ilk
+*.exp
+
+# Archives and packaged third-party files
+*.zip
+*.7z
+*.rar

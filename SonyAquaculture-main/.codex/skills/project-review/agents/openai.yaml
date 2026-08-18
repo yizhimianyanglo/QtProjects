@@ -1,0 +1,4 @@
+interface:
+  display_name: "C++/Qt 项目复习"
+  short_description: "按章节复习当前C++/Qt项目并持续记录知识点掌握进度"
+  default_prompt: "Use $project-review to review the current C++/Qt project chapter by chapter and track my progress."

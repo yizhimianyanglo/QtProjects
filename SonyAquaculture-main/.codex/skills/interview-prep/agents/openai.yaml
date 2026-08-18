@@ -1,0 +1,4 @@
+interface:
+  display_name: "C++/Qt 工业软件模拟面试"
+  short_description: "面向工业上位机、Qt桌面端与C++客户端岗位的模拟面试"
+  default_prompt: "Use $interview-prep to run a C++/Qt industrial software mock interview for the current project."
