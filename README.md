@@ -1,0 +1,2 @@
+# QtProjects
+此仓库记录着我学习Qt以来写过的大大小小的demo
