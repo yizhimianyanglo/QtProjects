@@ -1,4 +1,0 @@
-interface:
-  display_name: "C++/Qt 项目学习"
-  short_description: "自动扫描当前C++/Qt代码库并通过源码问答学习项目"
-  default_prompt: "Use $project-learner to discover and teach me the current C++/Qt project through code-grounded Q&A."
